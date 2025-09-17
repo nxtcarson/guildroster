@@ -1,0 +1,13 @@
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\Loops.Program.resources
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Seniors\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\whileloops.Program.resources
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\bin\Debug\GuildRosterBuilder.exe.config
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\bin\Debug\GuildRosterBuilder.exe
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\bin\Debug\GuildRosterBuilder.pdb
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\GuildRosterBuilder.exe
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\GuildRosterBuilder.pdb

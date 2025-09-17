@@ -1,0 +1,6 @@
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\bin\Debug\LoopsConsole.exe
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\bin\Debug\LoopsConsole.pdb
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\LoopsConsole.csproj.AssemblyReference.cache
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\LoopsConsole.csproj.CoreCompileInputs.cache
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\LoopsConsole.exe
+C:\Users\Seniors\source\repos\Loops\WindowsFormsApp2\obj\Debug\LoopsConsole.pdb
